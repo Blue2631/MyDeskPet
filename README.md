@@ -9,10 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Blue2631/MyDeskPet/releases/latest"><strong>下载 v1.0.0 Windows x64 瘦身便携包（454.76 MiB）→</strong></a>
+  <a href="https://github.com/Blue2631/MyDeskPet/releases/download/v1.0.0/MyDeskPet-v1.0.0-slim-Windows-x64.zip"><strong>① 下载完整包 v1.0.0（454.76 MiB）</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Blue2631/MyDeskPet/releases/download/v1.0.1/MyDeskPet-v1.0.1-patch.zip"><strong>② 下载 v1.0.1 更新补丁（80.4 KB）</strong></a>
   &nbsp;·&nbsp;
   <a href="https://space.bilibili.com/85465940"><strong>作者 B站主页 →</strong></a>
 </p>
+
+> **🔥 强烈推荐：解压完 `v1.0.0` 后，再把 `v1.0.1` 小补丁（仅 `80.4 KB`）覆盖进去！**  
+> 补丁包含 **几十 KB 一键自动更新** + **作者：广结天下善缘** + **B站 / GitHub 主页入口**。只需手动覆盖这一次，以后有小更新点一下就能自动升级！
 
 ---
 
@@ -25,10 +30,10 @@
 
 ## 快速开始
 
-1. 前往 [**Releases 页面**](https://github.com/Blue2631/MyDeskPet/releases/latest) 下载 `MyDeskPet-v1.0.0-slim-Windows-x64.zip`（约 `454.76 MiB`，附同名 `.sha256` 校验文件）。
-2. **完整解压**到本地目录，保持 `MyDeskPet.exe` 与 `data` 文件夹在同一目录。
-3. 双击猫脸图标 **`MyDeskPet.exe`** 启动。
-4. 右键**系统托盘图标**即可打开主面板、切换「安静陪伴」、回到屏幕中央或退出；默认快捷键 `Alt+H` 一键隐藏/恢复。
+1. **下载完整包**：点击 [**下载 v1.0.0 完整便携包（454.76 MiB）**](https://github.com/Blue2631/MyDeskPet/releases/tag/v1.0.0)（`MyDeskPet-v1.0.0-slim-Windows-x64.zip`）。
+2. **完整解压**：保持 `MyDeskPet.exe` 与 `data` 文件夹在同一目录。
+3. **（推荐）覆盖 `v1.0.1` 小补丁（`80.4 KB`）**：下载 [**MyDeskPet-v1.0.1-patch.zip**](https://github.com/Blue2631/MyDeskPet/releases/tag/v1.0.1) 解压覆盖到 `MyDeskPet` 目录（解锁一键自动更新）。
+4. **双击启动**：双击猫脸图标 **`MyDeskPet.exe`** 启动；右键系统托盘可打开主面板、安静陪伴、回中或退出（快捷键 `Alt+H` 隐藏/恢复）。
 
 ## 主要功能
 

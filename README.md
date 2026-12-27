@@ -41,7 +41,7 @@
 
 ## 作者与主页
 
-- **作者**：Blue2631
+- **作者**：广结天下善缘
 - **B站主页**：https://space.bilibili.com/85465940
 - **GitHub 仓库**：https://github.com/Blue2631/MyDeskPet
 
